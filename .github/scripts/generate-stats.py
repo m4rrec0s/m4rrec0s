@@ -8,13 +8,14 @@ USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER", "m4rrec0s")
 OUT = "profile/stats.svg"
 
 def get_json(url):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "m4rrec0s-profile-stats"
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "m4rrec0s-profile-stats",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=20) as response:
         return json.load(response)
 
