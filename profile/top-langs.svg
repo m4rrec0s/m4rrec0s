@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #0CF25D;
+            fill: #FF2A6D;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -99,9 +99,9 @@
           y="0.5"
           rx="6"
           height="99%"
-          stroke="#30363d"
+          stroke="#00F0FF"
           width="299"
-          fill="#0d1117"
+          fill="#0D0221"
           stroke-opacity="1"
         />
 

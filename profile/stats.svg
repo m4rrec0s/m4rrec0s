@@ -1,23 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180" role="img" aria-label="GitHub stats for m4rrec0s">
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2A6D"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+  </defs>
   <style>
-    .label { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
-    .value { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #0CF25D; }
-    .title { font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #0CF25D; }
-    .muted { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+    .label { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; letter-spacing: 1px; }
+    .value { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #00F0FF; }
+    .title { font: 700 17px 'Courier New', Consolas, monospace; fill: #FF2A6D; letter-spacing: 1px; }
+    .muted { font: 400 11px 'Courier New', Consolas, monospace; fill: #8b949e; }
   </style>
-  <rect x="0.5" y="0.5" width="494" height="179" rx="6" fill="#0d1117" stroke="#30363d"/>
-  <text x="24" y="34" class="title">GitHub Overview</text>
-  <text x="24" y="54" class="muted">@m4rrec0s · public activity</text>
+  <rect x="1" y="1" width="493" height="178" rx="6" fill="#0D0221" stroke="url(#neon)" stroke-width="2"/>
+  <path d="M10 24 V10 H24 M471 10 H485 V24 M485 156 V170 H471 M24 170 H10 V156" fill="none" stroke="#FCEE0A" stroke-width="2"/>
+  <text x="24" y="38" class="title">&gt; GITHUB_OVERVIEW</text>
+  <text x="24" y="57" class="muted">@m4rrec0s // public activity</text>
 
-  <line x1="165" y1="76" x2="165" y2="146" stroke="#30363d"/>
-  <line x1="330" y1="76" x2="330" y2="146" stroke="#30363d"/>
+  <line x1="165" y1="76" x2="165" y2="146" stroke="#2a1b4a"/>
+  <line x1="330" y1="76" x2="330" y2="146" stroke="#2a1b4a"/>
 
   <text x="82" y="106" text-anchor="middle" class="value">34</text>
-  <text x="82" y="130" text-anchor="middle" class="label">Public Repos</text>
+  <text x="82" y="130" text-anchor="middle" class="label">PUBLIC REPOS</text>
 
   <text x="247.5" y="106" text-anchor="middle" class="value">53</text>
-  <text x="247.5" y="130" text-anchor="middle" class="label">Followers</text>
+  <text x="247.5" y="130" text-anchor="middle" class="label">FOLLOWERS</text>
 
   <text x="413" y="106" text-anchor="middle" class="value">96</text>
-  <text x="413" y="130" text-anchor="middle" class="label">Following</text>
+  <text x="413" y="130" text-anchor="middle" class="label">FOLLOWING</text>
 </svg>
