@@ -22,24 +22,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Generate stats card
+      - name: Generate cards
         run: python3 .github/scripts/generate-stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&count_private=false&langs_count=6&hide=html,css,shell,kotlin&title_color=FF2A6D&bg_color=0D0221&text_color=c9d1d9&border_radius=6&border_color=00F0FF
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit generated cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/top-langs.svg
+          git add profile/cards.svg
           git diff --cached --quiet && exit 0
           git commit -m "chore: update GitHub stats cards"
           git push
