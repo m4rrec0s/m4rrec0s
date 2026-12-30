@@ -52,7 +52,7 @@
   <circle cx="460" cy="226" r="6" fill="#F1E05A"/><text x="476" y="231" class="text big">JavaScript</text><text x="830" y="231" text-anchor="end" class="accent big">3,7%</text><rect x="454" y="240" width="376" height="4" rx="2" fill="#1F2027"/><rect x="454" y="240" width="18.6" height="4" rx="2" fill="#F1E05A"/>
   <circle cx="460" cy="267" r="6" fill="#00ADD8"/><text x="476" y="272" class="text big">Go</text><text x="830" y="272" text-anchor="end" class="accent big">3,0%</text><rect x="454" y="281" width="376" height="4" rx="2" fill="#1F2027"/><rect x="454" y="281" width="15.1" height="4" rx="2" fill="#00ADD8"/>
   <circle cx="460" cy="308" r="6" fill="#7A86D1"/><text x="476" y="313" class="text big">PHP</text><text x="830" y="313" text-anchor="end" class="accent big">2,4%</text><rect x="454" y="322" width="376" height="4" rx="2" fill="#1F2027"/><rect x="454" y="322" width="12.1" height="4" rx="2" fill="#7A86D1"/>
-  <text x="454" y="372" class="note">atualizado em 29/12/2026</text>
+  <text x="454" y="372" class="note">atualizado em 30/12/2026</text>
   <text x="36" y="440" class="text">Repositórios</text><text x="36" y="478" class="accent number">34</text>
   <line x1="223" y1="424" x2="223" y2="484" stroke="#2A2B33"/>
   <text x="243" y="440" class="text">Commits no último ano</text><text x="243" y="478" class="accent number">213</text>
